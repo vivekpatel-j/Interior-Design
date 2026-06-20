@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { analyzeFloorPlan } from "@/lib/gemini";
+import { analyzeFloorPlan } from "@/src/lib/gemini";
 
 export const runtime = "nodejs"; // ensure this runs server-side, not edge
 
