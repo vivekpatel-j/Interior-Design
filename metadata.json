@@ -1,0 +1,6 @@
+{
+  "name": "AI Interior Design Platform",
+  "description": "Upload floor plans, explore luxurious 3D interior renders, and preview every room before construction with AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
